@@ -1,11 +1,19 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36623.8 d17.14
+VisualStudioVersion = 17.14.36623.8
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ControllerGetWay", "ControllerGetWay", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PL(Controller-GetWay)", "PL(Controller-GetWay)\PL(Controller-GetWay).csproj", "{BBA44DC6-BC58-4F26-8EEE-8E4EFD3753AB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "BL", "BL", "{0F82DE8C-F091-417D-9DED-DD3A43F1FD78}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BusinessLayer", "BusinessLayer\BusinessLayer.csproj", "{EB62D6EB-ADFA-48B4-BAE9-A2888683F03B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "DAL", "DAL", "{8CEAEE8F-E111-4E28-A581-07F12732E24C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Data Access Layer(DAL)", "Data Access Layer(DAL)\Data Access Layer(DAL).csproj", "{43070F08-3475-4840-A6A0-50E015DDE7DF}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -17,12 +25,22 @@ Global
 		{BBA44DC6-BC58-4F26-8EEE-8E4EFD3753AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{BBA44DC6-BC58-4F26-8EEE-8E4EFD3753AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{BBA44DC6-BC58-4F26-8EEE-8E4EFD3753AB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EB62D6EB-ADFA-48B4-BAE9-A2888683F03B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EB62D6EB-ADFA-48B4-BAE9-A2888683F03B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EB62D6EB-ADFA-48B4-BAE9-A2888683F03B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EB62D6EB-ADFA-48B4-BAE9-A2888683F03B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{43070F08-3475-4840-A6A0-50E015DDE7DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{43070F08-3475-4840-A6A0-50E015DDE7DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{43070F08-3475-4840-A6A0-50E015DDE7DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{43070F08-3475-4840-A6A0-50E015DDE7DF}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{BBA44DC6-BC58-4F26-8EEE-8E4EFD3753AB} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{EB62D6EB-ADFA-48B4-BAE9-A2888683F03B} = {0F82DE8C-F091-417D-9DED-DD3A43F1FD78}
+		{43070F08-3475-4840-A6A0-50E015DDE7DF} = {8CEAEE8F-E111-4E28-A581-07F12732E24C}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {ADDD8B6B-1C2A-4A5A-AC98-A76D0135909D}
